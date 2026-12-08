@@ -1,0 +1,19 @@
+body{
+    background:#f8fff8;
+    font-family:Arial, sans-serif;
+}
+
+.hero{
+    padding:60px;
+    background:#28a745;
+    color:white;
+    text-align:center;
+}
+
+h2{
+    color:#28a745;
+}
+
+footer{
+    margin-top:50px;
+}
